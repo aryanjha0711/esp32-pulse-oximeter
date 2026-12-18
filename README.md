@@ -6,10 +6,10 @@ hi! this is my first hardware project. I made a small pocket-sized pulse oximete
 
 *(Note: this is just a beginner hobby project for learning—please don't use it as a real medical device.)*
 
-## How It Works
+## How it Works
 When you put your finger on the MAX30102 sensor, it shines red and infrared light into your skin and checks how much light bounces back every time your heart beats. The ESP32 reads that data and figures out your heart rate (bpm) and blood oxygen level (spo2), then shows both numbers on the little OLED screen.
 
-## Files in This Repo
+## Files in this Repo
 - `Gerber_esp32-pulse-oximeter_PCB_esp32-pulse-oximeter_2026-12-18.zip` - My first custom circuit board (49mm x 33mm) that i designed in EasyEDA.
 - `ESP32 Pulse Oximeter - 3D case(5).stl` - A 3D-printed box and lid i made in Tinkercad with holes for the USB-C cable, screen, and finger sensor.
 - `pulse_oximeter.ino` - The Arduino code that runs on the ESP32.
@@ -22,7 +22,7 @@ Both the sensor and the screen connect using I2C with two 4.7k pull-up resistors
 - **SCL** -> `GPIO 9`
 
 
-## Parts List (BOM)
+## Parts list (BOM)
 
 | Part | Qty | What it's for | Source | Est. Price |
 | :--- | :--- | :--- | :--- | :--- |
@@ -44,7 +44,7 @@ Both the sensor and the screen connect using I2C with two 4.7k pull-up resistors
 | **Total** | | *(Including estimated shipping)* | | **~$43.14** |
 
 
-## How to Put It Together
+## How will i put it Together
 1. Order the PCB using `Gerber_esp32-pulse-oximeter_PCB_esp32-pulse-oximeter_2026-12-18.zip`.
 2. 3D print `ESP32 Pulse Oximeter - 3D case(5).stl` (doesn't need supports).
 3. Solder the headers, the two 4.7k resistors, and the ESP32 onto the board, then plug the OLED screen and sensor into the headers.
