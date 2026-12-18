@@ -46,6 +46,6 @@ Both the sensor and the screen connect using I2C with two 4.7k pull-up resistors
 
 ## How will i put it Together
 1. Order the PCB using `Gerber_esp32-pulse-oximeter_PCB_esp32-pulse-oximeter_2026-12-18.zip`.
-2. 3D print `ESP32 Pulse Oximeter - 3D case(5).stl` (doesn't need supports).
+2. 3D print `ESP32 Pulse Oximeter - 3D case(5).stl` .
 3. Solder the headers, the two 4.7k resistors, and the ESP32 onto the board, then plug the OLED screen and sensor into the headers.
-4. Upload `pulse_oximeter.ino` to the ESP32 using Arduino IDE (you'll need the SparkFun MAX3010x and Adafruit SSD1306 libraries).
+4. Upload `pulse_oximeter.ino` to the ESP32 using Arduino IDE.
