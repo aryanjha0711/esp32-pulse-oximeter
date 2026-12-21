@@ -1,0 +1,17 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,What it's for
+Custom PCB (49mm x 33mm),PCB,5,,2.00,https://jlcpcb.com,JLCPCB,Grant,JLCPCB,My 2-layer circuit board
+ESP32-C3 SuperMini,Part,1,,4.32,https://www.amazon.in/ESP32-Mini-Development-Board-Compatibility/dp/B0GQC8T6HV,Amazon.in,Grant,Robu.in / Amazon IN,Main microcontroller
+MAX30102 Sensor Module,Part,1,,2.49,https://amzn.in/d/0jeM42bZ,Amazon.in,Grant,Robu.in / Amazon IN,Heart rate & SpO2 sensor
+"0.96"" I2C OLED Display",Part,1,,2.26,https://robu.in/product/0-96-inch-i2c-iic-oled-lcd-module-4pin-with-vcc-gnd-white,Robu.in,Grant,Robu.in / Amazon IN,128x64 screen for BPM and SpO2
+4.7k Resistors (0805),Part,5,,0.01,https://robu.in/product/yageo-4-7k-ohm-1-4w-0805-surface-mount-resistor-pack-of-50,Robu.in,Grant,Robu.in / LCSC,Pull-up resistors for I2C
+1x4 Female Headers (2.54mm),Part,1,,1.18,https://www.amazon.in/RANDWICK-Female-Header-Socket-Connector/dp/B0D2X74HL9,Amazon.in,Grant,Robu.in / Amazon IN,Sockets to plug in the screen & sensor
+3D Printed Case,3D printed,1,,0.97,https://robu.in/product/3d-printing-service1/,Robu.in,Grant,Robu.in 3D Printing,Bottom box + lid printed in PLA
+Starter Soldering Iron Kit,Part,1,,17.95,https://robu.in/product/9-in-1-60w-soldering-handy-kit/,Robu.in,Grant,Robu.in / Amazon IN,Soldering iron + solder wire for PCB assembly
+SMD Tweezers & Flux,Part,1,,2.15,https://amzn.in/d/0fUsicRO,Amazon.in,Grant,Robu.in / Amazon IN,To hold and solder the tiny 0805 resistors
+Desoldering Braid (Solder Wick),Part,1,,0.47,https://robu.in/product/best-quality-solder-desoldering-wire-de-soldering-wick,Robu.in,Grant,Robu.in / Amazon IN,To easily clean up any extra solder on small pins
+Isopropyl Alcohol & Swabs,Part,1,,1.29,https://www.amazon.in/isopropyl-alcohol-99-pure/s?k=isopropyl+alcohol+99%25pure,Amazon.in,Grant,Local / Amazon IN,To clean flux off the PCB after soldering
+Kapton / Electrical Tape,Part,1,,1.61,https://amzn.in/d/0iX3jRPb,Amazon.in,Grant,Robu.in / Amazon IN,To insulate modules and hold the lid in place
+USB-C Data Cable,Part,1,,1.40,https://amzn.in/d/0edgiZ3B,Amazon.in,Grant,Robu.in / Amazon IN,To upload code and power the ESP32
+Basic Digital Multimeter,Part,1,,2.15,https://robu.in/product/digital-multimeter-small-yellow-color-lcd-ac-dc-measuring-voltage-current,Robu.in,Grant,Robu.in / Amazon IN,To test connections and make sure nothing is shorted
+Estimated Shipping,Shipping,,,9.50,,JLCPCB,Grant,JLCPCB / Robu.in,JLCPCB international shipping + local delivery
+Total,,,,49.75,,,,,
