@@ -49,3 +49,12 @@ Both the sensor and the screen connect using I2C with two 4.7k pull-up resistors
 2. 3D print `ESP32 Pulse Oximeter - 3D case(5).stl` .
 3. Solder the headers, the two 4.7k resistors, and the ESP32 onto the board, then plug the OLED screen and sensor into the headers.
 4. Upload `pulse_oximeter.ino` to the ESP32 using Arduino IDE.
+
+## Design Screenshots & 3D CAD Link
+- **Tinkercad 3D Enclosure Design:** https://www.tinkercad.com/things/iHzaGyzlGJl-esp32-pulse-oximeter-3d-case
+<img width="1907" height="1077" alt="Screenshot 2026-12-18 151233" src="https://github.com/user-attachments/assets/8b9dfae7-661f-4a38-8acb-b3385e26e6ff" />
+<img width="1911" height="1026" alt="Screenshot 2026-12-21 164804" src="https://github.com/user-attachments/assets/15ecf3c2-1604-4484-b773-fd5c7111bcd3" />
+<img width="1197" height="755" alt="Screenshot 2026-12-21 132810" src="https://github.com/user-attachments/assets/9dad7667-babc-40f7-b68a-48021ab758b8" />
+<img width="801" height="484" alt="Screenshot 2026-12-21 130825" src="https://github.com/user-attachments/assets/6d55f1bf-775a-4e1e-b39b-e96199bcaf28" />
+
+
